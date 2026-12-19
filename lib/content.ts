@@ -108,6 +108,13 @@ export type SiteContent = {
     description: string;
     button: string;
   };
+  privacy: {
+    footerLink: string;
+    eyebrow: string;
+    title: string;
+    updated: string;
+    sections: { heading: string; body: string }[];
+  };
 };
 
 const sharedWorkImages = {
@@ -321,6 +328,30 @@ export const siteContent: Record<Language, SiteContent> = {
       description:
         "If your project is time-sensitive, you can also email pawel@altusluna.com or reach out on WhatsApp at +35797492264.",
       button: "Back to homepage",
+    },
+    privacy: {
+      footerLink: "Privacy",
+      eyebrow: "Privacy policy",
+      title: "How Altus Luna handles your information",
+      updated: "Last updated: 19 December 2026",
+      sections: [
+        {
+          heading: "Who we are",
+          body: "Altus Luna is a creative studio in Paphos, Cyprus, run by Pawel. For any privacy question, email pawel@altusluna.com.",
+        },
+        {
+          heading: "Information you send us",
+          body: "When you use the project form, email or WhatsApp, we receive the details you choose to share, such as your name, business, contact details and project message. We use them only to reply to you and to plan your project. We do not sell or share them for advertising.",
+        },
+        {
+          heading: "DD Analytics (Google API access)",
+          body: "DD Analytics is a private tool used only by Altus Luna to read statistics for its own YouTube channel, Deception Dividend. With the channel owner's permission it reads YouTube Analytics and YouTube Data read-only: views, watch time, audience retention, subscribers and similar figures. It cannot upload, edit or delete anything. The data is used only for internal performance reports, is kept on the owner's own computer and private workspace, and is never sold or shared with third parties. Its use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be removed at any time at myaccount.google.com/permissions.",
+        },
+        {
+          heading: "Storage and your rights",
+          body: "We keep your information only as long as needed for the work or as required by law. You can ask to see, correct or delete it at any time by emailing pawel@altusluna.com.",
+        },
+      ],
     },
   },
   gr: {
@@ -538,11 +569,39 @@ export const siteContent: Record<Language, SiteContent> = {
         "Αν το έργο είναι επείγον, μπορείτε επίσης να στείλετε ηλεκτρονικό μήνυμα στο pawel@altusluna.com ή να επικοινωνήσετε στο WhatsApp στο +35797492264.",
       button: "Πίσω στην αρχική",
     },
+    privacy: {
+      footerLink: "Απόρρητο",
+      eyebrow: "Πολιτική απορρήτου",
+      title: "Πώς η Altus Luna χειρίζεται τις πληροφορίες σας",
+      updated: "Τελευταία ενημέρωση: 19 Δεκεμβρίου 2026",
+      sections: [
+        {
+          heading: "Ποιοι είμαστε",
+          body: "Η Altus Luna είναι δημιουργικό στούντιο στην Πάφο, Κύπρος, με υπεύθυνο τον Pawel. Για οποιαδήποτε ερώτηση σχετικά με το απόρρητο, γράψτε στο pawel@altusluna.com.",
+        },
+        {
+          heading: "Πληροφορίες που μας στέλνετε",
+          body: "Όταν χρησιμοποιείτε τη φόρμα έργου, το ηλεκτρονικό ταχυδρομείο ή το WhatsApp, λαμβάνουμε τα στοιχεία που επιλέγετε να μοιραστείτε, όπως όνομα, επιχείρηση, στοιχεία επικοινωνίας και μήνυμα για το έργο. Τα χρησιμοποιούμε μόνο για να σας απαντήσουμε και να σχεδιάσουμε το έργο σας. Δεν τα πουλάμε και δεν τα μοιραζόμαστε για διαφήμιση.",
+        },
+        {
+          heading: "DD Analytics (πρόσβαση σε Google API)",
+          body: "Το DD Analytics είναι ιδιωτικό εργαλείο που χρησιμοποιεί μόνο η Altus Luna για να διαβάζει στατιστικά του δικού της καναλιού YouTube, Deception Dividend. Με την άδεια του κατόχου του καναλιού διαβάζει, μόνο για ανάγνωση, δεδομένα YouTube Analytics και YouTube Data: προβολές, χρόνο παρακολούθησης, διατήρηση κοινού, συνδρομητές και παρόμοια στοιχεία. Δεν μπορεί να ανεβάσει, να αλλάξει ή να διαγράψει τίποτα. Τα δεδομένα χρησιμοποιούνται μόνο για εσωτερικές αναφορές απόδοσης, φυλάσσονται στον υπολογιστή και στον ιδιωτικό χώρο εργασίας του κατόχου και δεν πωλούνται ούτε κοινοποιούνται σε τρίτους. Η χρήση πληροφοριών από τα Google API τηρεί την Πολιτική Δεδομένων Χρηστών των Google API Services, συμπεριλαμβανομένων των απαιτήσεων Limited Use. Η πρόσβαση μπορεί να ανακληθεί οποιαδήποτε στιγμή στο myaccount.google.com/permissions.",
+        },
+        {
+          heading: "Αποθήκευση και δικαιώματά σας",
+          body: "Κρατάμε τις πληροφορίες σας μόνο όσο χρειάζεται για τη δουλειά ή όσο απαιτεί ο νόμος. Μπορείτε να ζητήσετε να τις δείτε, να τις διορθώσετε ή να τις διαγράψετε οποιαδήποτε στιγμή στέλνοντας μήνυμα στο pawel@altusluna.com.",
+        },
+      ],
+    },
   },
 };
 
 export function getProjectHref(language: Language) {
   return language === "gr" ? "/gr/start-project" : "/start-project";
+}
+
+export function getPrivacyHref(language: Language) {
+  return language === "gr" ? "/gr/privacy" : "/privacy";
 }
 
 export function getHomeHref(language: Language) {

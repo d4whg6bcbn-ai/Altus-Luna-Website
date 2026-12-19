@@ -1,7 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { getHomeHref, getProjectHref, type SiteContent } from "@/lib/content";
+import {
+  getHomeHref,
+  getPrivacyHref,
+  getProjectHref,
+  type SiteContent,
+} from "@/lib/content";
 
 type FooterProps = {
   content: SiteContent;
@@ -14,6 +19,7 @@ export function Footer({ content }: FooterProps) {
     { label: content.nav.work, href: `${homeHref}#work` },
     { label: content.nav.about, href: `${homeHref}#about` },
     { label: content.nav.contact, href: getProjectHref(content.language) },
+    { label: content.privacy.footerLink, href: getPrivacyHref(content.language) },
   ];
 
   return (
