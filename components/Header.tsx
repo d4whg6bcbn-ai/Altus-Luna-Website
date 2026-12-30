@@ -31,12 +31,12 @@ export function Header({
         <Link href={homeHref} className="group flex items-center">
           <span className="flex h-12 items-center rounded-full border border-transparent bg-[linear-gradient(135deg,rgba(0,0,0,0.82),rgba(15,18,18,0.78))_padding-box,linear-gradient(135deg,rgba(244,241,234,0.2),rgba(126,147,169,0.12),rgba(244,241,234,0.04))_border-box] py-1.5 pl-2 pr-4 shadow-[0_14px_40px_rgba(0,0,0,0.32)] transition-all duration-300 group-hover:shadow-[0_16px_44px_rgba(0,0,0,0.42)] sm:h-14 sm:pr-5">
             <Image
-              src="/images/altus-luna-logo.svg"
+              src="/images/altus-luna-logo.png"
               alt="Altus Luna"
-              width={969}
-              height={200}
+              width={1010}
+              height={240}
               priority
-              className="h-8 w-auto sm:h-10"
+              className="h-9 w-auto sm:h-11"
             />
           </span>
         </Link>

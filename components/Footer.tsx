@@ -31,11 +31,11 @@ export function Footer({ content }: FooterProps) {
         <div className="flex max-w-xl flex-col gap-5">
           <div className="flex h-12 w-fit items-center rounded-full border border-white/10 bg-black/70 py-1.5 pl-2 pr-4 shadow-[0_14px_40px_rgba(0,0,0,0.28)] sm:h-14 sm:pr-5">
             <Image
-              src="/images/altus-luna-logo.svg"
+              src="/images/altus-luna-logo.png"
               alt="Altus Luna"
-              width={969}
-              height={200}
-              className="h-8 w-auto sm:h-10"
+              width={1010}
+              height={240}
+              className="h-9 w-auto sm:h-11"
             />
           </div>
           <p className="max-w-md text-sm leading-6 text-[#c9c6bd]">
