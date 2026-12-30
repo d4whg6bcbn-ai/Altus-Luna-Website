@@ -29,19 +29,14 @@ export function Footer({ content }: FooterProps) {
       <div className="absolute bottom-[-12rem] left-[-10rem] h-[28rem] w-[28rem] rounded-full bg-[#7f95ad]/26 blur-3xl" />
       <div className="page-shell relative flex flex-col gap-10 md:flex-row md:items-center md:justify-between">
         <div className="flex max-w-xl flex-col gap-5">
-          <div className="flex h-12 w-fit items-center gap-3 rounded-full border border-white/10 bg-black/70 py-1.5 pl-1.5 pr-4 shadow-[0_14px_40px_rgba(0,0,0,0.28)] sm:h-14 sm:gap-3.5 sm:pr-5">
-            <span className="relative h-9 w-9 overflow-hidden rounded-full sm:h-11 sm:w-11">
-              <Image
-                src="/images/favicon.png"
-                alt=""
-                fill
-                sizes="44px"
-                className="object-cover"
-              />
-            </span>
-            <span className="text-sm font-semibold uppercase tracking-[0.16em] text-[#f4f1ea] sm:text-base">
-              Altus Luna
-            </span>
+          <div className="flex h-12 w-fit items-center rounded-full border border-white/10 bg-black/70 py-1.5 pl-2 pr-4 shadow-[0_14px_40px_rgba(0,0,0,0.28)] sm:h-14 sm:pr-5">
+            <Image
+              src="/images/altus-luna-logo.svg"
+              alt="Altus Luna"
+              width={969}
+              height={200}
+              className="h-8 w-auto sm:h-10"
+            />
           </div>
           <p className="max-w-md text-sm leading-6 text-[#c9c6bd]">
             {content.footer.description}

@@ -29,20 +29,15 @@ export function Header({
     <header className="sticky top-0 z-30 border-b border-white/10 bg-[linear-gradient(180deg,rgba(7,9,9,0.9),rgba(7,9,9,0.72))] text-[#f4f1ea] shadow-[0_1px_0_rgba(255,255,255,0.04)] backdrop-blur-xl">
       <div className="page-shell flex items-center justify-between gap-4 py-3">
         <Link href={homeHref} className="group flex items-center">
-          <span className="flex h-12 items-center gap-3 rounded-full border border-transparent bg-[linear-gradient(135deg,rgba(0,0,0,0.82),rgba(15,18,18,0.78))_padding-box,linear-gradient(135deg,rgba(244,241,234,0.2),rgba(126,147,169,0.12),rgba(244,241,234,0.04))_border-box] py-1.5 pl-1.5 pr-4 shadow-[0_14px_40px_rgba(0,0,0,0.32)] transition-all duration-300 group-hover:shadow-[0_16px_44px_rgba(0,0,0,0.42)] sm:h-14 sm:gap-3.5 sm:pr-5">
-            <span className="relative h-9 w-9 overflow-hidden rounded-full sm:h-11 sm:w-11">
-              <Image
-                src="/images/favicon.png"
-                alt=""
-                fill
-                priority
-                sizes="44px"
-                className="object-cover"
-              />
-            </span>
-            <span className="text-sm font-semibold uppercase tracking-[0.16em] text-[#f4f1ea] sm:text-base">
-              Altus Luna
-            </span>
+          <span className="flex h-12 items-center rounded-full border border-transparent bg-[linear-gradient(135deg,rgba(0,0,0,0.82),rgba(15,18,18,0.78))_padding-box,linear-gradient(135deg,rgba(244,241,234,0.2),rgba(126,147,169,0.12),rgba(244,241,234,0.04))_border-box] py-1.5 pl-2 pr-4 shadow-[0_14px_40px_rgba(0,0,0,0.32)] transition-all duration-300 group-hover:shadow-[0_16px_44px_rgba(0,0,0,0.42)] sm:h-14 sm:pr-5">
+            <Image
+              src="/images/altus-luna-logo.svg"
+              alt="Altus Luna"
+              width={969}
+              height={200}
+              priority
+              className="h-8 w-auto sm:h-10"
+            />
           </span>
         </Link>
 
